@@ -1,0 +1,38 @@
+Day2:
+
+
+*Introduction to Java
+Java is a popular, reliable programming language used to build the behind-the-scenes logic (the backend) of websites, mobile apps, and large business systems. Created in 1995, it remains one of the most trusted tools in software development—especially for banks, e-commerce platforms, and big companies that need speed, security, and stability.
+
+
+*JDK, JRE, and JVM
+JVM (Java Virtual Machine): The actual engine that reads and runs your Java code. It translates Java into instructions your specific computer (Windows, Mac, or Linux) understands.
+
+JRE (Java Runtime Environment): Everything needed to run a finished Java program. It contains the JVM plus built-in helper tools (libraries) that Java programs rely on. If you only want to run Java apps, you just need the JRE.
+
+JDK (Java Development Kit): The complete toolbox needed to write and build Java programs. It includes the JRE plus developer tools like the compiler (javac), which turns your human-readable code into machine-friendly bytecode.
+
+
+*Variables and data types:
+
+int	   Whole numbers (no decimals)	                  int age = 25;
+double	   Numbers with decimal points	                  double price = 19.99;
+char	   A single letter or symbol (in single quotes)	  char grade = 'A';
+boolean	   Only two choices: true or false	          boolean isLoggedIn = true;
+String	   Text or words (in double quotes)	          String name = "Aarav";
+
+
+*Operators:
+
+Arithmetic Operators (Math): + (add), - (subtract), * (multiply), / (divide), % (remainder after division).
+    Example: 10 % 3 gives 1 (because 10 divided by 3 leaves a remainder of 1).
+
+Comparison Operators (True/False checks): == (equal to), != (not equal to), > (greater than), < (less than), >=, <=.
+    Example: 5 > 3 gives true.
+
+Logical Operators (Combining checks):
+    && (AND): Both sides must be true (age >= 18 && hasTicket).
+    || (OR): At least one side must be true (isWeekend || isHoliday).
+    ! (NOT): Flips true to false (!isRaining).
+
+
